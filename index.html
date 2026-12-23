@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+<meta charset="utf-8">
+<title>A nossa Memory Lane</title>
+<meta name="claude:search" content="Álbum de viagens de família em formato cinematográfico para telemóvel. Ao fazer scroll, um avião voa sobre um globo 3D de destino em destino, a câmara desce até ao mapa em relevo e abrem-se as fotografias de cada viagem com parallax. Azul egípcio, azul pedra e vermelho escarlate. Também: memory lane, diário de viagens, scrollytelling.">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#03203D">
+<meta name="robots" content="noindex">
+<link rel="stylesheet" href="style.css">
+</head>
+<body class="loading">
+<div id="load" role="status" aria-label="A carregar">
+  <div class="ring"><svg viewBox="0 0 200 200" aria-hidden="true"><circle class="t" cx="100" cy="100" r="88"/><circle class="p" id="lp" cx="100" cy="100" r="88" pathLength="100"/></svg>
+  <div class="orb" id="lo"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 1.5c.9 0 1.5 1.6 1.5 3.4v4.2l8.5 5v2l-8.500-2.600v4.700l2.500 1.900v1.500L12 20.600l-4 1v-1.500l2.500-1.900v-4.700L2 16.100v-2l8.500-5V4.900c0-1.800.6-3.400 1.500-3.400z"/></svg></div>
+  <b id="ln">0</b></div>
+  <p id="lt">A fazer as malas</p>
+</div>
+
+<canvas id="map" aria-hidden="true"></canvas>
+<div id="veil" aria-hidden="true"></div>
+
+<main id="main">
+  <section class="hero" id="inicio">
+    <div class="in">
+      <h1><span>Memory</span><span>Lane</span></h1>
+      <p>As viagens da Benedita, da Rita, do Sergio e dos avós.</p>
+      <button class="btn" id="go">Começar a viagem</button>
+    </div>
+  </section>
+  <div id="trip"></div>
+  <section class="fin" id="fim">
+    <div class="in">
+      <h2 id="ft"></h2>
+      <dl id="fs"></dl>
+      <button class="btn" id="again">Viajar outra vez</button>
+    </div>
+  </section>
+</main>
+
+<div id="hud" aria-live="off"><div class="route"><span id="hf"></span><i><b id="hp"></b></i><span id="ht"></span></div><div class="km"><b id="hk">0</b> km</div></div>
+<div id="land"><p id="ld"></p><h2 id="lh"></h2><p id="lc"></p></div>
+
+<nav id="dock" aria-label="Viagem">
+  <button id="play" aria-label="Reproduzir a viagem"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="a" d="M8 5.200v13.600a.8.8 0 0 0 1.200.7l11-6.800a.8.8 0 0 0 0-1.400l-11-6.800A.8.8 0 0 0 8 5.200z"/><path class="b" d="M7 5h3.500v14H7zM13.500 5H17v14h-3.500z"/></svg></button>
+  <button id="where"><span id="dn">Início</span><i><b id="dp"></b></i></button>
+</nav>
+
+<dialog id="sheet" aria-label="Itinerário"><div class="grab"></div><h2>Itinerário</h2><ol id="list"></ol><button class="x" data-x aria-label="Fechar"></button></dialog>
+<dialog id="box" aria-label="Fotografia"><div class="rail" id="rail"></div><p id="bc"></p><button class="x" data-x aria-label="Fechar"></button></dialog>
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
